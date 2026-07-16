@@ -1,3 +1,5 @@
+<!-- Neofetch-style profile inspired by https://github.com/Andrew6rant -->
+
 <div align="center">
 
 <a href="https://resume-psi-lovat.vercel.app"><img src="./quentin-card.svg" alt="Quentin Sinig — Solo Founder and CEO at Looties" width="760"></a>
