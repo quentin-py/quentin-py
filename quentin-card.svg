@@ -58,7 +58,7 @@
 <text x="427" y="206.4" font-size="13.5" xml:space="preserve"><tspan fill="#ff7ac6">AI </tspan><tspan fill="#39414f">..........</tspan><tspan fill="#c9d1d9"> vLLM · PyTorch · uv</tspan></text>
 <text x="427" y="227.2" font-size="13.5" xml:space="preserve"><tspan fill="#ff7ac6">Infra </tspan><tspan fill="#39414f">.......</tspan><tspan fill="#c9d1d9"> Docker · Tailscale · Linux · CUDA</tspan></text>
 <text x="427" y="248.0" font-size="13.5" xml:space="preserve"><tspan fill="#ff7ac6">Research </tspan><tspan fill="#39414f">....</tspan><tspan fill="#c9d1d9"> quantization · pruning · compilation</tspan></text>
-<text x="427" y="268.8" font-size="13.5" xml:space="preserve"><tspan fill="#ff7ac6">Harness </tspan><tspan fill="#39414f">.....</tspan><tspan fill="#c9d1d9"> Google · Microsoft · Earendil</tspan></text>
+<text x="427" y="268.8" font-size="13.5" xml:space="preserve"><tspan fill="#ff7ac6">Harness </tspan><tspan fill="#39414f">.....</tspan><tspan fill="#c9d1d9"> Harness² · FreeHand · Pi Durable</tspan></text>
 <text x="427" y="289.6" font-size="13.5" xml:space="preserve"><tspan fill="#ff7ac6">Prev </tspan><tspan fill="#39414f">........</tspan><tspan fill="#c9d1d9"> Strapi · Kestra · Platform.sh · Pruna</tspan></text>
 <text x="427" y="310.4" font-size="13.5" fill="#57d7e0" font-weight="bold" xml:space="preserve">─ Currently ─</text>
 <text x="427" y="331.2" font-size="13.5" xml:space="preserve"><tspan fill="#ff7ac6">Building </tspan><tspan fill="#39414f">....</tspan><tspan fill="#c9d1d9"> sovereign local frontier AI for SMEs</tspan></text>
