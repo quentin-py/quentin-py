@@ -27,11 +27,11 @@
 
 Agent harness work studied, benchmarked and adapted into my own development harness:
 
-| Harness / paper | Source | What I took from it |
+| Lab | Project | What I took from it |
 |---|---|---|
-| [Harness²](https://github.com/google-research/harness2) | Google Research | Recursive harness refinement: Propose → Probe → Compose, grounded in run results |
-| [FreeHand](https://github.com/microsoft/FreeHand) · arXiv:2612.02442 | Microsoft Research | Minimal prompts and more autonomy on frontier models, tight rails on small ones |
-| [Pi Durable](https://earendil.com/posts/pi-durable/) | Earendil | Durable tasks, checkpoints and side-effect-aware replay |
+| Google Research | [Harness²](https://github.com/google-research/harness2) | Recursive harness refinement: Propose → Probe → Compose, grounded in run results |
+| Microsoft Research | [FreeHand](https://github.com/microsoft/FreeHand) | Minimal prompts and more autonomy on frontier models, tight rails on small ones |
+| Earendil | [Pi Durable](https://earendil.com/posts/pi-durable/) | Durable tasks, checkpoints and side-effect-aware replay |
 
 <p align="center">
   <img alt="Contribution streak" src="https://streak-stats.demolab.com?user=quentin-py&theme=github-dark-blue&hide_border=true&background=0d1117&ring=FF5FB0&fire=FF5FB0&currStreakLabel=39E6D6">
