@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="./quentin-card.svg" alt="quentindotpy — CEO &amp; Founder, Local Frontier Lab" width="760">
+<img src="./card-2026-12.svg" alt="quentindotpy — CEO &amp; Founder, Local Frontier Lab" width="760">
 
 <h3>Building sovereign local frontier AI for SMEs.</h3>
 <p><sub>Inference · quantization · pruning · compilation — from research to production boxes.</sub></p>
