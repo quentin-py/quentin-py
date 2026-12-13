@@ -4,7 +4,7 @@
 
 <img src="./quentin-card.svg" alt="quentindotpy — CEO &amp; Founder, Local Frontier Lab" width="760">
 
-<h3>Building frontier AI that runs locally.</h3>
+<h3>Building sovereign local frontier AI for SMEs.</h3>
 <p><sub>Inference · quantization · pruning · compilation — from research to production boxes.</sub></p>
 
 </div>
