@@ -20,14 +20,28 @@
   <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
   <img alt="Tailscale" src="https://img.shields.io/badge/Tailscale-242424?style=for-the-badge&logo=tailscale&logoColor=white">
   <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
-  <img alt="Orca ADE" src="https://img.shields.io/badge/Orca_ADE-FF5FB0?style=for-the-badge&logo=&logoColor=white">
+  <img alt="Orca" src="https://img.shields.io/badge/Orca-FF5FB0?style=for-the-badge&logo=&logoColor=white">
 </p>
 
+### Harness engineering
+
+Agent harness work studied, benchmarked and adapted into my own development harness:
+
+| Lab | Project | What I took from it |
+|---|---|---|
+| Google Research | [Harness²](https://github.com/google-research/harness2) | Recursive harness refinement: Propose → Probe → Compose, grounded in run results |
+| Microsoft Research | [FreeHand](https://github.com/microsoft/FreeHand) | Minimal prompts and more autonomy on frontier models, tight rails on small ones |
+| NVIDIA | [NOOA · labs-OO-Agents](https://github.com/NVIDIA-NeMo/labs-OO-Agents) | Typed, deterministic scripts over LLM loops for mechanical work |
+| Spotify | [shunt](https://github.com/spotify/portal-ai-plugins/tree/main/plugins/shunt) | Offloading I/O-heavy work to lighter models |
+| Cloudflare | [security-audit](https://github.com/cloudflare/security-audit-skill) | Six-phase security audit with adversarial validation |
+| Earendil | [Pi Durable](https://earendil.com/posts/pi-durable/) | Durable tasks, checkpoints and side-effect-aware replay |
+
 <p align="center">
-  <b>Seen in</b> · Silicon Carne · Maddyness · Les Echos · BFM Business
+  <img alt="Contribution streak" src="https://streak-stats.demolab.com?user=quentin-py&theme=github-dark-blue&hide_border=true&background=0d1117&ring=FF5FB0&fire=FF5FB0&currStreakLabel=39E6D6">
 </p>
 
 <p align="center">
   <a href="https://linkedin.com/in/quentinsinig"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://x.com/quentindotpy"><img alt="X" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"></a>
   <a href="https://substack.com/@quentinsinig"><img alt="Substack" src="https://img.shields.io/badge/Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white"></a>
 </p>
