@@ -31,9 +31,6 @@ Agent harness work studied, benchmarked and adapted into my own development harn
 |---|---|---|
 | Google Research | [Harness²](https://github.com/google-research/harness2) | Recursive harness refinement: Propose → Probe → Compose, grounded in run results |
 | Microsoft Research | [FreeHand](https://github.com/microsoft/FreeHand) | Minimal prompts and more autonomy on frontier models, tight rails on small ones |
-| NVIDIA | [NOOA · labs-OO-Agents](https://github.com/NVIDIA-NeMo/labs-OO-Agents) | Typed, deterministic scripts over LLM loops for mechanical work |
-| Spotify | [shunt](https://github.com/spotify/portal-ai-plugins/tree/main/plugins/shunt) | Offloading I/O-heavy work to lighter models |
-| Cloudflare | [security-audit](https://github.com/cloudflare/security-audit-skill) | Six-phase security audit with adversarial validation |
 | Earendil | [Pi Durable](https://earendil.com/posts/pi-durable/) | Durable tasks, checkpoints and side-effect-aware replay |
 
 <p align="center">
